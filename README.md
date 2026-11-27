@@ -92,7 +92,7 @@ Built a full-stack transit application that finds optimal metro and bus routes.
 
 ## Coding Achievements
 
-- Solved **700+ problems** on LeetCode.
+- Solved **800+ problems** on LeetCode.
 - Maximum LeetCode rating: **1764**.
 - Ranked in the **Top 9.5% globally** on LeetCode.
 - **3★ CodeChef** programmer.
